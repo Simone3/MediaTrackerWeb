@@ -12,6 +12,8 @@ The commands, what each one does, and how webpack is wired.
 
 **TypeScript stays on 6.x, and `ts-loader` with it on 9.x.** TypeScript 7 is the native compiler and no longer ships the JavaScript compiler API that `typescript-eslint` (whose peer range stops below 6.1) is built on, and `ts-loader` 10 requires TypeScript 7. Move all three together once `typescript-eslint` supports 7. ESLint is held back too, for a different reason ([§14.3](14-testing.md#143-eslint)).
 
+**webpack stays on 5.113.0.** 5.114 swapped Terser for webpack's own JavaScript minifier, which still miscompiles Firebase Auth as of 5.114.1: it inlines a function into an object literal and prints nothing in its place (`{loadJS:,…}`), so the production bundle is a syntax error and the page never boots. Neither the tests nor `npm start` minify, so only a production build shows it. Before moving webpack past 5.113.0, run `npm run build` and `node --check` the emitted `dist/assets/bundle.*.js`, then open the built page.
+
 ## 3.2 Commands
 
 ```sh
