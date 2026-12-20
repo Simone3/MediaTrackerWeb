@@ -6,7 +6,9 @@
 
 ## 3.1 Node baseline
 
-`engines.node` is `24.x`. Dependencies are pinned to exact versions — no `^`, no `~` — so an install reproduces the same tree.
+`engines.node` is `26.x`, the active LTS line; the Render Blueprint (`../render.yaml`) pins the exact release through `NODE_VERSION`, which takes precedence over `engines`. Dependencies are pinned to exact versions — no `^`, no `~` — so an install reproduces the same tree.
+
+**TypeScript stays on 6.x.** TypeScript 7 is the native compiler and no longer ships the JavaScript compiler API that `typescript-eslint` (whose peer range stops below 6.1), `ts-node`, `ts-node-dev` and `tsc-alias` are built on. Move to 7 only once all of them support it.
 
 ## 3.2 Commands
 
