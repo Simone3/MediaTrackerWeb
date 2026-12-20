@@ -1,4 +1,4 @@
-import React, { ForwardedRef, ReactElement, forwardRef } from 'react';
+import { ForwardedRef, ReactElement, forwardRef } from 'react';
 import { InputComponent, InputComponentProps } from 'app/components/presentational/generic/input';
 import { PillButtonComponent } from 'app/components/presentational/generic/pill-button';
 import { i18n } from 'app/utilities/i18n';

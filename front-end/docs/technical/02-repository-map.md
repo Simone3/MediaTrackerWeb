@@ -11,7 +11,7 @@ Where everything lives. Generated folders — `node_modules/`, `coverage/`, buil
 | File | Purpose |
 | --- | --- |
 | `index.tsx` | The browser entry point: `reflect-metadata`, the global stylesheet, and `<App />` in strict mode |
-| `package.json` | Scripts and exact dependency versions. `engines.node` is `24.x` |
+| `package.json` | Scripts and exact dependency versions. `engines.node` is `26.x` |
 | `webpack.config.js` | Bundling, the dev server, the `app` alias and the injected environment defines ([§3.3](03-build-and-run.md#33-webpack)) |
 | `tsconfig.json` | TypeScript for the application, `strict` included ([§15.7](15-invariants-and-pitfalls.md#157-strict-is-on-and-formik-blanks-empty-strings)) |
 | `tsconfig.webpack.json` | The separate TypeScript config the webpack config itself is checked against |

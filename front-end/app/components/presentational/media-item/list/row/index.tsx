@@ -1,4 +1,4 @@
-import React, { ReactElement } from 'react';
+import { ReactElement } from 'react';
 import { BookMediaItemRowComponent } from 'app/components/presentational/media-item/list/row/book';
 import { MediaTypeSwitcherComponent } from 'app/components/presentational/generic/media-switcher';
 import { MovieMediaItemRowComponent } from 'app/components/presentational/media-item/list/row/movie';
