@@ -1,4 +1,4 @@
-import React, { ForwardedRef, ReactElement, forwardRef, useEffect, useRef, useState } from 'react';
+import { ForwardedRef, ReactElement, forwardRef, useEffect, useRef, useState } from 'react';
 import { InputComponent, InputComponentProps } from 'app/components/presentational/generic/input';
 
 /**

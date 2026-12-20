@@ -8,7 +8,9 @@ The commands, what each one does, and how webpack is wired.
 
 ## 3.1 Node baseline
 
-`engines.node` is `24.x`. Dependencies are pinned to exact versions — no `^`, no `~` — so an install reproduces the same tree.
+`engines.node` is `26.x`, the active LTS line; the Render Blueprint (`../render.yaml`) pins the exact release through `NODE_VERSION`, which takes precedence over `engines`. Dependencies are pinned to exact versions — no `^`, no `~` — so an install reproduces the same tree.
+
+**TypeScript stays on 6.x, and `ts-loader` with it on 9.x.** TypeScript 7 is the native compiler and no longer ships the JavaScript compiler API that `typescript-eslint` (whose peer range stops below 6.1) is built on, and `ts-loader` 10 requires TypeScript 7. Move all three together once `typescript-eslint` supports 7. ESLint is held back too, for a different reason ([§14.3](14-testing.md#143-eslint)).
 
 ## 3.2 Commands
 
